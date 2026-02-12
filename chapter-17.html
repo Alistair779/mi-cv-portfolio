@@ -1,253 +1,198 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
+        <meta charset="UTF-8">
         <title>Currículum Vitae - Alejandro Jiménez Reyes</title>
         
         <style type="text/css">
-            /* Selectores de nivel de bloque: Aseguran que las etiquetas HTML5 se comporten como contenedores */
+            /* Selectores de nivel de bloque: Aseguran estructura en navegadores antiguos */
             header, section, footer, aside, nav, article, figure, figcaption {
-                display: block;}
-
-            /* Estilos generales del documento: Definición de colores base y tipografía */
-            body {
-                /* Cambio a un color de texto gris azulado profesional */
-                color: #445566;
-                /* Fondo general en un tono crema muy suave */
-                background-color: #f0f2f5;
-                /* Imagen de fondo del documento */
-                background-image: url("images/fondo.jpg");
-                background-position: center;
-                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-                line-height: 1.4em;
-                margin: 0px;}
-
-            /* Contenedor principal: Limita el ancho y centra el contenido en pantalla */
-            .wrapper {
-                width: 940px;
-                margin: 20px auto 20px auto;
-                /* Borde más suave en color azul medianoche */
-                border: 2px solid #2c3e50;
-                /* Fondo blanco para el área de contenido */
-                background-color: #ffffff;}
-
-            /* Cabecera: Espacio para la identidad visual del alumno */
-            header {
-                height: 160px;
-                /* Imagen de cabecera personalizada */
-                background-image: url(images/header.jpg);
-                background-size: cover;
-                background-position: center;
+                display: block;
             }
 
-            /* Título oculto: Técnica SEO para mantener el nombre accesible a buscadores sin mostrarlo visualmente */
-            h1 {
-                text-indent: -9999px;
-                width: 940px;
-                height: 130px;
-                margin: 0px;}
+            /* Estilos generales: Colores base y tipografía profesional */
+            body {
+                color: #445566; /* Gris azulado */
+                background-color: #f0f2f5; /* Fondo crema suave */
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                line-height: 1.6em;
+                margin: 0px;
+            }
 
-            /* Barras horizontales: Estilos para el menú de navegación y el pie de página */
+            /* Contenedor principal: Centrado y con relieve */
+            .wrapper {
+                width: 940px;
+                margin: 20px auto;
+                border: 2px solid #2c3e50;
+                background-color: #ffffff;
+                box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            }
+
+            /* Header: Bloque de color corporativo sólido */
+            header {
+                height: 160px;
+                background-color: #34495e; /* Azul acero */
+                color: #ffffff;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding-left: 30px;
+            }
+
+            h1 {
+                font-size: 2.5em;
+                margin: 0px;
+                font-weight: normal;
+            }
+
+            /* Navegación y Footer: Fondos oscuros para contraste */
             nav, footer {
                 clear: both;
                 color: #ffffff;
-                /* Color de fondo azul oscuro profesional */
                 background-color: #2c3e50;
-                height: 30px;}
+                height: 35px;
+                line-height: 35px;
+            }
 
-            /* Estructura del menú: Eliminación de viñetas y ajuste de posición */
             nav ul {
                 margin: 0px;
-                padding: 5px 0px 5px 30px;}
+                padding: 0px 0px 0px 30px;
+                list-style: none;
+            }
 
-            /* Ítems del menú: Disposición horizontal */
             nav li {
                 display: inline;
-                margin-right: 40px;}
+                margin-right: 40px;
+            }
 
-            /* Estilos de los enlaces del menú */
             nav li a {
                 color: #ffffff;
-                text-decoration: none;}
+                text-decoration: none;
+                font-weight: bold;
+            }
 
-            /* Interactividad: Cambio de color al pasar el cursor o en sección activa */
             nav li a:hover, nav li a.current {
-                color: #1abc9c; /* Tono turquesa para destacar */}
+                color: #1abc9c; /* Turquesa para interacción */
+            }
 
-            /* Columna principal: Contiene la información académica y profesional */
+            /* Main Content: Layout de dos columnas */
             section.main-content {
                 float: left;
                 width: 659px;
-                /* Separador lateral sutil */
-                border-right: 1px solid #dcdde1;}
-
-            /* Artículos: Bloques de contenido con limpieza de flotados */
-            article {
-                clear: both;
-                overflow: auto;
-                width: 100%;}
-
-            /* Agrupación de títulos: Espaciado superior para secciones */
-            hgroup {
-                margin-top: 40px;}
-
-            /* Contenedor de imágenes: Marco decorativo para fotos y logos */
-            figure {
-                float: left;
-                width: 290px;
-                height: 220px;
-                padding: 5px;
-                margin: 20px;
-                border: 1px solid #dcdde1;
-                box-sizing: border-box;
-                display: flex;
-                justify-content: center;
-                align-items: center;
+                border-right: 1px solid #dcdde1;
+                min-height: 500px;
+                padding-bottom: 20px;
             }
 
-            /* Pie de foto: Descripción breve bajo la imagen */
-            figcaption {
-                font-size: 90%;
-                text-align: left;
-                color: #7f8c8d;}
+            article {
+                clear: both;
+                padding: 0px 30px;
+                margin-bottom: 30px;
+            }
 
-            /* Columna lateral: Contiene habilidades y datos de contacto */
-            aside {
-                width: 230px;
-                float: left;
-                padding: 0px 0px 0px 20px;}
+            hgroup {
+                margin-top: 30px;
+                border-bottom: 2px solid #f0f2f5;
+                padding-bottom: 10px;
+            }
 
-            /* Enlaces laterales: Formateados como botones de lista */
-            aside section a {
-                display: block;
-                padding: 10px;
-                border-bottom: 1px solid #f1f2f6;}
-
-            /* Efecto hover en enlaces laterales */
-            aside section a:hover {
-                color: #2c3e50;
-                background-color: #ecf0f1;}
-
-            /* Enlaces generales: Definición de color corporativo */
-            a {
-                color: #2980b9;
-                text-decoration: none;}
-
-            /* Encabezados: Normalización de estilo tipográfico */
-            h1, h2, h3 {
-                font-weight: normal;}
-
-            /* Estilo para títulos de sección (h2) */
             h2 {
                 margin: 10px 0px 5px 0px;
-                padding: 0px;
-                color: #2c3e50;}
+                color: #2c3e50;
+                font-size: 1.8em;
+            }
 
-            /* Estilo para subtítulos (h3) */
             h3 {
-                margin: 0px 0px 10px 0px;
-                /* Color destacado azul acero */
-                color: #34495e;}
+                margin: 0px;
+                color: #2980b9;
+                font-size: 1.2em;
+            }
 
-            /* Pie de página: Espaciado y tamaño de fuente */
+            /* Barra lateral (Aside) */
+            aside {
+                width: 250px;
+                float: left;
+                padding: 20px 0px;
+                background-color: #fafbfc;
+            }
+
+            aside section {
+                padding: 0px 20px 20px 20px;
+            }
+
+            aside section a {
+                display: block;
+                padding: 8px 0px;
+                border-bottom: 1px solid #eeeeee;
+                color: #2c3e50;
+                text-decoration: none;
+            }
+
             footer {
-                font-size: 80%;
-                padding: 7px 0px 0px 20px;}
+                font-size: 0.9em;
+                padding-left: 30px;
+            }
         </style>
-        
     </head>
 
     <body>
         <div class="wrapper">
             
             <header>
-                <h1>Alejandro Jiménez Reyes - Desarrollador Web</h1>
-                <nav>
-                    <ul>
-                        <li><a href="#inicio" class="current">Inicio</a></li> 
-                        <li><a href="#estudios">Estudios</a></li>
-                        <li><a href="#experiencia">Experiencia</a></li>
-                        <li><a href="#contacto">Contacto</a></li>
-                    </ul>
-                </nav>
+                <h1>Alejandro Jiménez Reyes</h1>
+                <p>Estudiante de SMR y Desarrollador Web</p>
             </header>
 
+            <nav>
+                <ul>
+                    <li><a href="#" class="current">Inicio</a></li> 
+                    <li><a href="#">Estudios</a></li>
+                    <li><a href="#">Experiencia</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+
             <section class="main-content"> 
-                <article id="inicio">
-                    <figure>
-                        <img src="images/alejandro_perfil.jpg" alt="Perfil de Alejandro Jiménez Reyes" style="max-width: 100%; height: auto;" />
-                        <figcaption>Alejandro Jiménez Reyes - Perfil Profesional</figcaption>
-                    </figure>
-                    
+                <article>
                     <hgroup>
-                        <h2>Bienvenido a mi CV y Portafolio</h2>
-                        <h3>Un desarrollador web apasionado por la tecnología</h3>
+                        <h2>Perfil Profesional</h2>
+                        <h3>Pasión por la tecnología e intuición</h3>
                     </hgroup>
-                    
-                    <p>Alejandro Jiménez Reyes es un estudiante que defiende con gran esmero el uso de la intuición en la programación. Siempre buscando aprender nuevas tecnologías y enfrentar desafíos creativos.</p>
+                    <p>Estudiante dedicado con gran enfoque en la resolución intuitiva de problemas y aprendizaje continuo en entornos de desarrollo.</p>
                 </article>   
 
-                <article id="estudios">
-                    <figure>
-                        <img src="images/estudios_icono.jpg" alt="Icono de estudios" style="max-width: 100%; height: auto;" />
-                        <figcaption>Formación Académica Relevante</figcaption>
-                    </figure>
-                    
+                <article>
                     <hgroup>
                         <h2>Educación</h2>
                         <h3>Grados y Certificaciones</h3>
                     </hgroup>
-                    
                     <p>
-                        Educación Secundaria Obligatoria<br />
-                        Certificado de "Intuition Man (2026)"<br />
-                        Especializado en Ajedrez<br />
-                        Dominio de uso de IA.
+                        <strong>Sistemas Microinformáticos y Redes (SMR)</strong><br />
+                        Certificado de "Intuition Man" (2026)<br />
+                        Especialización en lógica y herramientas de IA.
                     </p>
                 </article>   
-
-                <article id="experiencia">
-                    <figure>
-                        <img src="images/experiencia_icono.jpg" alt="Icono de experiencia" style="max-width: 100%; height: auto;" />
-                        <figcaption>Trayectoria Profesional</figcaption>
-                    </figure>
-                    
-                    <hgroup>
-                        <h2>Experiencia Profesional</h2>
-                        <h3>Proyectos y roles desempeñados</h3>
-                    </hgroup>
-                    
-                    <p>
-                        Estudiante de SMR<br />
-                        Prácticas en IES Torre Almenara<br />
-                    </p>
-                </article>
-
             </section>
 
             <aside>
-                <section class="popular-recipes"> 
-                    <h2>Habilidades Clave</h2>
-                    <a href="">HTML5 & CSS3</a>
-                    <a href="">JavaScript (ES6+)</a>
-                    <a href="">Diseño Responsivo</a>
-                    <a href="">Control de Versiones (Git)</a>
-                    <a href="">UI/UX Básicas</a>
+                <section> 
+                    <h2>Habilidades</h2>
+                    <a href="#">HTML5 & CSS3</a>
+                    <a href="#">Git & GitHub</a>
+                    <a href="#">Diseño Web</a>
                 </section>
                 
-                <section class="contact-details" id="contacto">
+                <section id="contacto">
                     <h2>Contacto</h2>
-                    <p>Alejandro Jiménez Reyes<br />
-                        Calle El Cristo de Fidel, 42<br />
-                        6767 En algún lugar de la mancha<br />
+                    <p>
                         Email: <a href="mailto:ajimrey1909@g.educaand.es">ajimrey1909@g.educaand.es</a><br />
-                        LinkedIn: <a href="https://linkedin.com/in/alejandrojr" target="_blank">/in/alejandrojr</a><br />
-                        GitHub: <a href="https://github.com/Alistair779" target="_blank">/alejandrojr</a>
+                        GitHub: /Alistair779
                     </p>
                 </section>
             </aside>
 
             <footer>
-                &copy; Alejandro Jiménez Reyes 2024. Todos los derechos reservados.
+                &copy; Alejandro Jiménez Reyes 2026. Todos los derechos reservados.
             </footer>
         </div>
     </body>
